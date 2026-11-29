@@ -8,8 +8,10 @@ status: wip
 description:
   - Placeholder entry. The real description comes later.
 
-poster: poster.png
-posterAlt: Placeholder poster of libcoadd, an empty frame on a plain grid.
+poster: libcoadd.webp
+posterAlt: >-
+  Provisional poster: an engineering drawing of a bicycle with square wheels, stamped APPROVED,
+  under the slogan “Trust me, I'm an engineer”.
 accent: '#4a6fa5'
 
 # --- Données de TEST (zurp-embedded, 2026-11-29) : la forme d'une mesure, pas une mesure. ---
