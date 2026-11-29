@@ -17,6 +17,7 @@ accent: '#4a6fa5'
 # --- Données de TEST (zurp-embedded, 2026-11-29) : la forme d'une mesure, pas une mesure. ---
 # À remplacer par de vraies mesures, ou à retirer, quand libcoadd aura un banc.
 measurements:
+  illustrative: true
   conditions:
     machine: Lorem Ipsum workstation, 8 cores at 3.0 GHz
     runs: 10
