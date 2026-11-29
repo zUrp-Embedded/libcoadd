@@ -11,3 +11,47 @@ description:
 poster: poster.png
 posterAlt: Placeholder poster of libcoadd, an empty frame on a plain grid.
 accent: '#4a6fa5'
+
+# --- Données de TEST (zurp-embedded, 2026-11-29) : la forme d'une mesure, pas une mesure. ---
+# À remplacer par de vraies mesures, ou à retirer, quand libcoadd aura un banc.
+measurements:
+  conditions:
+    machine: Lorem Ipsum workstation, 8 cores at 3.0 GHz
+    runs: 10
+    statistic: median
+    date: 2026-11-29
+    commit: 'deadbee'          # un commit en hexa, 7 à 40 chiffres, ENTRE GUILLEMETS
+  results:
+    - quantity: Coadd time, 100 frames of 4096 × 4096
+      value: 1.8
+      unit: s
+      protocol: BENCHMARKS.md#lorem
+      reference:
+        name: Lorem Stack 1.0
+        value: 4.5
+        better: lower          # le produit gagne : ×2.5
+    - quantity: Peak memory, same stack
+      value: 410
+      unit: MB
+      protocol: BENCHMARKS.md#lorem
+      reference:
+        name: Ipsum Coadd 2.3
+        value: 290
+        better: lower          # la référence gagne : ×1.4
+    - quantity: Sigma-clipping rejection pass
+      value: 0.6
+      unit: s
+      protocol: BENCHMARKS.md#ipsum
+                               # sans comparaison : une lib n'a pas toujours d'amont
+
+fileStatus:
+  - state: done
+    text: Lorem ipsum — mean and median stacking of aligned frames.
+  - state: in-progress
+    text: Dolor sit amet — sigma-clipped rejection.
+  - state: not-started
+    text: Consectetur — drizzle.
+  - state: out-of-scope
+    text: Adipiscing — frame registration; frames come in already aligned.
+
+installCommand: cargo add --git https://github.com/zUrp-Embedded/libcoadd coadd
